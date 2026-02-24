@@ -1,0 +1,90 @@
+    
+.flag1 {
+    height: 450px;
+    width: 600px;
+    font-size: 0;
+    position: relative;
+    left: 300px; 
+}
+
+.sm1  {
+    width: 600px;
+    height: 165px;
+}
+
+.df1 {
+    width: 595px;
+    height: 120px;
+    background-color:white;
+}
+.sm1 > div {
+    display: inline-block;
+    height: 165px;
+}
+.same1 {
+    background-color: #ef2b2d;
+}
+.fr1 {
+    width: 150px;
+}
+.sc1 {
+    width: 92px;
+    background-color: white;
+}
+.th1 {
+    width: 350px;
+}
+
+.wth1 {
+    height: 165px;
+    width: 50px;
+    background-color: #002768;
+    position: relative;
+    left: 20px;
+}
+.qwe1 {
+    width: 100%;
+    height: 50px;
+    background-color: #002768;
+    position: relative;
+    top: 40px;
+}
+.df1 > div {
+    display: inline-block;
+    height: 120px;
+}
+
+.iop1 {
+    height: 40px;
+    width: 50px;
+    background-color: #002768;
+    position: relative;
+}
+#r41 {
+    top: 0px;
+    left: 20px;
+}
+.rty1 {
+    background-color: blue;
+}
+
+.asd1 {
+    height: 50px;
+    width: 100%;
+    background-color: #002768;
+    position: relative;
+    top: 0px;
+}
+#r51 {
+    bottom: 0px;
+    left: 20px;
+}
+#norway {
+    text-transform: capitalize;
+    color: #002768;
+    text-align: center;
+}
+
+body {
+    background-color: antiquewhite;
+}

@@ -1,0 +1,45 @@
+#usa {
+    text-transform: capitalize;
+    color: #db3e00;
+    font-size: 40px;
+    text-align: center;
+}
+.flag2 {
+    height: 450px;
+    width: 600px;
+    font-size: 0;
+    position: relative;
+    left: 300px;
+}
+
+.same2 {
+    width: 600px;
+    height: 35px;
+}
+
+.red2 {
+    background-color: #db3e00;
+}
+.wht2 {
+    background-color: #f2f2f2;
+}
+
+.blu2 {
+    height: 245px;
+    width: 280px;
+    background-color: #3d266c;
+    position: absolute;
+    top: 0;
+    left: 0px;
+}
+
+.str2 {
+    height: 27px;
+    width: 45px;
+    display: inline-block;
+}
+
+.lft2 {
+    position: relative;
+    left: 20px;
+}
